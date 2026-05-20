@@ -1,0 +1,106 @@
+* {
+  font-family: JetBrainsMono Nerd Font;
+  font-size: 13px;
+}
+
+window#waybar {
+  background-color: rgba(30, 30, 46, 0.85);
+  border-bottom: 2px solid rgba(203, 166, 247, 0.4);
+  color: #cdd6f4;
+  transition-property: background-color;
+  transition-duration: 0.5s;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+  padding: 0 4px;
+}
+
+#workspaces button {
+  padding: 0 8px;
+  background-color: transparent;
+  color: #cdd6f4;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+}
+
+#workspaces button:hover {
+  background: rgba(203, 166, 247, 0.2);
+  border-bottom: 3px solid #cba6f7;
+}
+
+#workspaces button.active {
+  background-color: rgba(203, 166, 247, 0.25);
+  border-bottom: 3px solid #cba6f7;
+}
+
+#workspaces button.urgent {
+  background-color: #f38ba8;
+  color: #1e1e2e;
+}
+
+#clock,
+#battery,
+#cpu,
+#memory,
+#temperature,
+#network,
+#pulseaudio,
+#tray {
+  padding: 0 10px;
+  color: #cdd6f4;
+}
+
+#clock {
+  color: #cba6f7;
+  font-weight: bold;
+}
+
+#battery {
+  color: #a6e3a1;
+}
+
+#battery.charging {
+  color: #a6e3a1;
+}
+
+#battery.warning:not(.charging) {
+  color: #f9e2af;
+}
+
+#battery.critical:not(.charging) {
+  color: #f38ba8;
+  animation-name: blink;
+  animation-duration: 0.5s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+#cpu {
+  color: #89b4fa;
+}
+
+#memory {
+  color: #89dceb;
+}
+
+#temperature {
+  color: #fab387;
+}
+
+#temperature.critical {
+  color: #f38ba8;
+}
+
+#network.disconnected {
+  color: #f38ba8;
+}
+
+tooltip {
+  background-color: #1e1e2e;
+  border: 1px solid #45475a;
+  border-radius: 8px;
+  color: #cdd6f4;
+}
